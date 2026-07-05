@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Promociones</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="promociones.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Anton&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="shortcut icon" href="archivo/1052997956620349129.jpg" type="image/x-icon">
+</head>
+<body>
+    <header id="encabezado">
+        <a href="index.html" id="logo">Adidas</a>
+        <nav id="menu">
+            <a href="index.html">Inicio</a>
+            <a href="nosotros.html">Nosotros</a>
+            <a href="blog.html">Blogs</a>
+            <a href="galeria.html">Galeria</a>
+            <a href="videos.html">Videos</a>
+            <a href="promociones.html">Promociones</a>
+            <a href="combos.html">Combos</a>
+            <a href="contactos.html">Contactos</a>
+        </nav>
+    </header>
+    <main id="contenido">
+        <section id="titulo">
+            <h1 id="owo">Promociones Adidas</h1>
+            <p>Ofertas especiales en zapatillas, ropa deportiva y accesorios Adidas.</p>
+        </section>
+        <section id="promo-principal">
+            <div id="promo-texto">
+                <span>BLACK SPORT DEAL</span>
+                <h2>Hasta 50% OFF</h2>
+                <p>Renueva tu estilo deportivo con descuentos exclusivos en productos seleccionados. Promoción válida por tiempo limitado.</p>
+                <button class="boton-promo" data-bs-toggle="modal" data-bs-target="#modalPromo">
+                    Reclamar promoción
+                </button>
+            </div>
+            <div id="promo-descuento">
+                <h3>50%</h3>
+                <p>OFF</p>
+            </div>
+        </section>
+        <section id="tarjetas-promos">
+            <article class="promo-card">
+                <div class="promo-img img-zapatillas"></div>
+                <div class="promo-info">
+                    <span>-30%</span>
+                    <h2>Zapatillas Urbanas</h2>
+                    <p>Modelos Adidas para uso diario con diseño moderno.</p>
+                    <button data-bs-toggle="modal" data-bs-target="#modalPromo">Reclamar</button>
+                </div>
+            </article>
+            <article class="promo-card">
+                <div class="promo-img img-polos"></div>
+                <div class="promo-info">
+                    <span>2x1</span>
+                    <h2>Polos Deportivos</h2>
+                    <p>Compra un polo Adidas y llévate otro gratis.</p>
+                    <button data-bs-toggle="modal" data-bs-target="#modalPromo">Reclamar</button>
+                </div>
+            </article>
+            <article class="promo-card">
+                <div class="promo-img img-casacas"></div>
+                <div class="promo-info">
+                    <span>-40%</span>
+                    <h2>Casacas Training</h2>
+                    <p>Prendas deportivas para entrenar con comodidad.</p>
+                    <button data-bs-toggle="modal" data-bs-target="#modalPromo">Reclamar</button>
+                </div>
+            </article>
+        </section>
+    </main>
+    <div class="modal fade" id="modalPromo" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Promoción Activada</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal">×</button>
+                </div>
+                <div class="modal-body">
+                    <p>Tu promoción Adidas fue reclamada correctamente. Presenta este mensaje en tienda o úsalo en tu compra online.</p>
+                </div>
+                <div class="modal-footer">
+                    <button class="btn-modal" data-bs-dismiss="modal">Entendido</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <footer id="pie-pagina">
+        <p>Síguenos en nuestras redes sociales</p>
+        <div id="redes">
+            <a href="https://www.facebook.com/adidasPE/?brand_redir=182162001806727&locale=es_LA#" id="facebook"><i class="fa-brands fa-facebook"></i></a>
+            <a href="https://www.instagram.com/adidaspe/?hl=es" id="instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://www.tiktok.com/@adidas?lang=es" id="tiktok"><i class="fa-brands fa-tiktok"></i></a>
+            <a href="https://www.youtube.com/adidas" id="youtube"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+    </footer>
+    <audio id="audioplayer" autoplay loop src="archivo/Cancion de fondo.mp3"></audio>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>

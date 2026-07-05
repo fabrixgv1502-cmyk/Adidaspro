@@ -1,0 +1,402 @@
+body{
+    background-image: url(archivo/Fondo\ Adidas.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    margin: 0;
+    height: 100%;
+    font-family: "Poppins", sans-serif;
+}
+#encabezado{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 10;
+    background: rgba(0, 0, 0, 0.444);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 16px 7%;
+}
+#logo{
+    color: white;
+    font-size: 30px;
+    font-weight: 800;
+    letter-spacing: 0.05em;
+    font-family: "Anton", sans-serif;
+    text-decoration: none;
+}
+#menu{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+#menu a{
+    color: white;
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 14px;
+    padding: 10px 14px;
+    border-radius: 999px;
+    transition: 0.3s ease;
+    text-shadow: 1px 1px 3px white;
+    text-decoration: none;
+}
+#menu a:hover{
+    background: cornflowerblue;
+    color: white;
+    box-shadow: 1px 1px 10px white;
+    transform: translateY(5px) scale(1.2);
+}
+#contenido{
+    width: 92%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding-top: 120px;
+}
+#titulo{
+    text-align: center;
+    margin-bottom: 40px;
+}
+#titulo h1{
+    font-family: "Anton", sans-serif;
+    color: white;
+    font-size: 110px;
+    margin-bottom: 8px;
+    text-shadow: 5px 10px 5px black;
+    transition: 0.3s;
+}
+#titulo h1:hover{
+    transform: translateY(-10px) scale(1.03);
+}
+#titulo p{
+    color: whitesmoke;
+    font-size: 28px;
+    text-shadow: 5px 10px 5px black;
+}
+#promo-principal{
+    background: rgba(190, 190, 190, 0.95);
+    border-radius: 28px;
+    padding: 45px;
+    margin-bottom: 40px;
+    display: grid;
+    grid-template-columns: 1.4fr 0.8fr;
+    gap: 30px;
+    align-items: center;
+    box-shadow: 1px 1px 15px white;
+    overflow: hidden;
+    position: relative;
+}
+#promo-principal::before{
+    content: "";
+    position: absolute;
+    width: 90px;
+    height: 130%;
+    background: rgba(255,255,255,0.35);
+    top: -15%;
+    right: 18%;
+    transform: rotate(25deg);
+    animation: franja 4s ease-in-out infinite;
+}
+#promo-principal::after{
+    content: "";
+    position: absolute;
+    width: 90px;
+    height: 130%;
+    background: rgba(255,255,255,0.25);
+    top: -15%;
+    right: 28%;
+    transform: rotate(25deg);
+    animation: franja 4s ease-in-out infinite 0.4s;
+}
+#promo-texto{
+    position: relative;
+    z-index: 2;
+}
+#promo-texto span{
+    background: black;
+    color: white;
+    padding: 10px 18px;
+    font-weight: 900;
+    display: inline-block;
+    margin-bottom: 18px;
+}
+#promo-texto h2{
+    font-family: "Anton", sans-serif;
+    font-size: 70px;
+    color: black;
+    margin-bottom: 16px;
+}
+#promo-texto p{
+    color: black;
+    font-size: 24px;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+.boton-promo,
+.promo-info button{
+    background: black;
+    color: white;
+    border: 2px solid black;
+    padding: 15px 28px;
+    font-weight: 900;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.boton-promo:hover,
+.promo-info button:hover{
+    background: white;
+    color: black;
+    transform: translateY(-5px);
+    box-shadow: 1px 1px 15px black;
+}
+#promo-descuento{
+    background: black;
+    color: white;
+    min-height: 300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 1px 1px 20px white;
+    animation: flotar 3s ease-in-out infinite;
+    position: relative;
+    z-index: 2;
+}
+#promo-descuento h3{
+    font-family: "Anton", sans-serif;
+    font-size: 100px;
+}
+#promo-descuento p{
+    font-size: 35px;
+    font-weight: 900;
+    letter-spacing: 8px;
+}
+#tarjetas-promos{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+    margin-bottom: 50px;
+}
+.promo-card{
+    background: rgb(190, 190, 190);
+    border-radius: 24px;
+    overflow: hidden;
+    box-shadow: 1px 1px 15px white;
+    transition: 0.3s;
+}
+.promo-card:hover{
+    transform: translateY(-10px) scale(1.03);
+}
+.promo-img{
+    height: 260px;
+    background-size: cover;
+    background-position: center;
+    filter: grayscale(100%);
+    transition: 0.4s;
+}
+.promo-card:hover .promo-img{
+    filter: grayscale(0);
+    transform: scale(1.08);
+}
+.img-zapatillas{
+    background-image: url("archivo/Spezial.avif");
+}
+.img-polos{
+    background-image: url("archivo/ROPA\ URBANO.avif");
+}
+.img-casacas{
+    background-image: url("archivo/ropa-adidas.avif");
+}
+.promo-info{
+    padding: 28px;
+    color: black;
+}
+.promo-info span{
+    background: black;
+    color: white;
+    padding: 8px 16px;
+    font-weight: 900;
+    display: inline-block;
+    margin-bottom: 15px;
+}
+.promo-info h2{
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+.promo-info p{
+    font-size: 20px;
+    line-height: 1.5;
+    margin-bottom: 22px;
+}
+.modal{
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 2000;
+    display: none;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    opacity: 0;
+    transition: opacity 0.35s ease;
+}
+
+.modal.show{
+    display: block;
+    opacity: 1;
+}
+
+.modal.fade .modal-dialog{
+    transform: translateY(-40px) scale(0.95);
+    opacity: 0;
+    transition: transform 0.35s ease, opacity 0.35s ease;
+}
+
+.modal.show .modal-dialog{
+    transform: translateY(0) scale(1);
+    opacity: 1;
+}
+.modal-dialog{
+    width: 90%;
+    max-width: 520px;
+    margin: 130px auto;
+}
+.modal-content{
+    background: black;
+    color: white;
+    border: 2px solid white;
+    box-shadow: 1px 1px 30px white;
+}
+.modal-header,
+.modal-footer{
+    padding: 22px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.modal-header{
+    border-bottom: 1px solid rgba(255,255,255,0.3);
+}
+.modal-footer{
+    border-top: 1px solid rgba(255,255,255,0.3);
+    justify-content: flex-end;
+}
+.modal-title{
+    font-size: 24px;
+    font-weight: 900;
+    text-transform: uppercase;
+}
+.modal-body{
+    padding: 28px 22px;
+}
+.modal-body p{
+    font-size: 20px;
+    line-height: 1.7;
+}
+.btn-close{
+    background: none;
+    border: none;
+    color: white;
+    font-size: 35px;
+    cursor: pointer;
+}
+.btn-modal{
+    background: white;
+    color: black;
+    border: none;
+    padding: 12px 24px;
+    font-weight: 900;
+    cursor: pointer;
+}
+.modal-backdrop{
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1990;
+    width: 100vw;
+    height: 100vh;
+    background: black;
+}
+.modal-backdrop.show{
+    opacity: 0.75;
+}
+body.modal-open{
+    overflow: hidden;
+}
+#pie-pagina{
+    text-align: center;
+    padding: 32px 16px 48px;
+}
+#pie-pagina p{
+    margin-bottom: 16px;
+    color: white;
+    font-weight: 600;
+    font-size: 30px;
+    text-shadow: 10px 10px 10px black;
+}
+#redes{
+    display: flex;
+    justify-content: center;
+    gap: 13px;
+    margin-top: 16px;
+}
+#redes a{
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: #10211f;
+    color: white;
+    font-size: 14px;
+    font-weight: 800;
+    transition: transform 0.3s ease, background 0.3s ease;
+    box-shadow: 1px 1px 15px whitesmoke;
+}
+#redes a:hover{
+    transform: translateY(-5px) scale(1.08);
+    background: red;
+}
+@keyframes flotar{
+    0%,100%{
+        transform: translateY(0);
+    }
+    50%{
+        transform: translateY(-18px);
+    }
+}
+@keyframes franja{
+    0%,100%{
+        transform: rotate(25deg) translateY(0);
+    }
+    50%{
+        transform: rotate(25deg) translateY(25px);
+    }
+}
+@media(max-width: 900px){
+    #titulo h1{
+        font-size: 70px;
+    }
+    #titulo p{
+        font-size: 22px;
+    }
+    #promo-principal{
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+    #tarjetas-promos{
+        grid-template-columns: 1fr;
+    }
+    #promo-texto h2{
+        font-size: 50px;
+    }
+}

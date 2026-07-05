@@ -1,0 +1,27 @@
+:root{
+  --color1: #05AFF2;
+  --color2: #F2F2F2;
+  --color3: #020202;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+}
+body{
+  font-family: "Montserrat", Arial, sans-serif;
+  background: var(--color2);
+  color: var(--color2);
+  line-height: 1.7;
+}
+a {
+  text-decoration: none;
+}
+img {
+  max-width: 100%;
+  display: block;
+}
+

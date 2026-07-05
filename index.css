@@ -1,0 +1,105 @@
+#body-index{
+    background-image: url(archivo/Fondo\ Adidas.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    margin: 0;
+    height: 100%;
+}
+#main-index{
+    min-height: 100%;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 32px;
+}
+#div-index{
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.55);
+}
+#section-index{
+    position: relative;
+    z-index: 2;
+    color: white;
+    max-width: 900px;
+}
+#section-index h1{
+    font-size: 200px;
+    letter-spacing: 1.3px;
+    text-transform: uppercase;
+    font-weight: 800;
+    font-family: "Anton", sans-serif;
+    text-shadow: 3px 3px 0 gray, 6px 6px 20px black;
+}
+#owo:hover{
+    transform: translateY(-10px) scale(1.3);
+}
+#slogan{
+    font-size: 40px;
+    font-weight: 600;
+    margin: 16px 0 32px;
+    font-family: "Anton", sans-serif;
+    text-shadow: 5px 10px 5px black;
+}
+#slogan:hover{
+    transform: translateY(-10px) scale(1.03);
+}
+#sitios{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-bottom: 24px;
+}
+#sitios a,
+main-nav a{
+    color: white;
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 14px;
+    padding: 10px 14px;
+    border-radius: 999px;
+    transition: 0.3s ease;
+    text-shadow: 1px 1px 5px black;
+}
+#sitios a:hover{
+    background: black;
+    color: white;
+    box-shadow: 1px 1px 15px white;
+    transform: translateY(5px) scale(1.5);
+}
+#redes{
+    display: flex;
+    justify-content: center;
+    gap: 13px;
+    margin-top: 16px;
+}
+#redes a{
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #10211f;
+  color: white;
+  font-size: 14px;
+  font-weight: 800;
+  transition: transform 0.3s ease, background 0.3s ease;  
+  box-shadow: 1px 1px 15px whitesmoke;
+}
+#redes a:hover{
+  transform: translateY(-5px) scale(1.08);
+  background: red;
+}
+#audioplayer{
+    margin-top: 24px;
+    width: 100%;
+    max-width: 360px;
+}

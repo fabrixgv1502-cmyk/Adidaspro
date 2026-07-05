@@ -1,0 +1,157 @@
+body{
+    background-image: url(archivo/Fondo\ Adidas.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    margin: 0;
+    height: 100%;
+}
+
+#encabezado{
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 10;
+  background: rgba(0, 0, 0, 0.444);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px 7%;   
+}
+#logo{
+    color: white;
+    font-size: 30px;
+    font-weight: 800;
+    letter-spacing: 0.05em;
+    font-family: "Anton", sans-serif;    
+}
+#menu{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px;   
+}
+#menu a{
+  color: white;
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: 14px;
+  padding: 10px 14px;
+  border-radius: 999px;
+  transition: 0.3s ease;
+  text-shadow: 1px 1px 3px white;   
+}
+#menu a:hover{
+  background: cornflowerblue;
+  color: white; 
+  box-shadow: 1px 1px 10px white;
+  transform: translateY(5px) scale(1.5);   
+}
+#owo:hover{
+  transform: translateY(-10px) scale(1.03);
+}
+#contenido{
+  width: 92%;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding-top: 120px;    
+}
+#titulo{
+  text-align: center;
+  margin-bottom: 32px;    
+}
+#titulo h1{
+    font-family: "Anton", sans-serif;
+    color: white;
+    font-size: 120px;
+    margin-bottom: 8px;
+    text-shadow: 5px 10px 5px black;   
+}
+#titulo p{
+    color: whitesmoke;
+    font-size: 30px;
+    text-shadow: 5px 10px 5px black;  
+}
+#pie-pagina{
+  text-align: center;
+  padding: 32px 16px 48px;
+}
+#pie-pagina p{
+  margin-bottom: 16px;
+  color: white;
+  font-weight: 600;    
+  font-size: 30px;
+  text-shadow: 10px 10px 10px black;
+}
+#redes{
+  display: flex;
+  justify-content: center;
+  gap: 13px;
+  margin-top: 16px;    
+}
+#redes a{
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #10211f;
+  color: white;
+  font-size: 14px;
+  font-weight: 800;
+  transition: transform 0.3s ease, background 0.3s ease;  
+  box-shadow: 1px 1px 15px whitesmoke;    
+}
+#redes a:hover{
+  transform: translateY(-5px) scale(1.08);
+  background: red;
+}
+#seccion-youtube, #seccion-vimeo{
+  background: rgb(190, 190, 190);
+  border-radius: 24px;
+  box-shadow: black;
+  color: black;
+  padding: 32px;
+  margin-bottom: 32px;
+  box-shadow: 1px 1px 15px white;
+}
+#seccion-youtube:hover{
+  transform: translateY(-10px) scale(1.03);
+}
+#seccion-vimeo:hover{
+  transform: translateY(-10px) scale(1.03);
+}
+#seccion-youtube h2, #seccion-vimeo h2{
+  color: black;
+  margin-bottom: 8px;
+  font-size: 50px;    
+}
+#seccion-youtube p, #seccion-vimeo p{
+  margin-bottom: 16px;   
+  font-size: 30px; 
+}
+#video-youtube,
+#video-vimeo {
+  position: relative;
+  width: 100%;
+  padding-bottom: 56.25%;
+  height: 0;
+  overflow: hidden;
+  border-radius: 18px;
+  box-shadow: black;
+}
+#video-youtube iframe,
+#video-vimeo iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border: none;
+}

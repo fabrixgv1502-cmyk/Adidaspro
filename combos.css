@@ -1,0 +1,464 @@
+body{
+    background-image: url("archivo/Fondo Adidas.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    margin: 0;
+    min-height: 100vh;
+    font-family: "Poppins", sans-serif;
+}
+#encabezado{
+    background: rgba(0, 0, 0, 0.72);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+    padding: 14px 0;
+    backdrop-filter: blur(8px);
+}
+#logo{
+    color: white;
+    font-size: 30px;
+    font-weight: 800;
+    letter-spacing: 0.05em;
+    font-family: "Anton", sans-serif;
+    text-decoration: none;
+}
+#logo:hover{
+    color: white;
+    transform: scale(1.05);
+}
+#menu{
+    gap: 6px;
+}
+#menu .nav-link{
+    color: white;
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 13px;
+    padding: 10px 13px;
+    border-radius: 999px;
+    transition: 0.3s ease;
+    text-shadow: 1px 1px 3px white;
+}
+#menu .nav-link i{
+    margin-right: 4px;
+}
+#menu .nav-link:hover,
+#menu .nav-link.active{
+    background: cornflowerblue;
+    color: white;
+    box-shadow: 1px 1px 10px white;
+    transform: translateY(5px) scale(1.08);
+}
+#contenido{
+    width: 92%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding-top: 130px;
+}
+#titulo{
+    text-align: center;
+    margin-bottom: 32px;
+}
+#titulo h1{
+    font-family: "Anton", sans-serif;
+    color: white;
+    font-size: 115px;
+    margin-bottom: 8px;
+    text-shadow: 5px 10px 5px black;
+    transition: 0.3s;
+}
+#titulo h1:hover{
+    transform: translateY(-10px) scale(1.03);
+}
+#titulo p{
+    color: whitesmoke;
+    font-size: 28px;
+    text-shadow: 5px 10px 5px black;
+}
+#seccion-carrusel{
+    background: rgb(190, 190, 190);
+    border-radius: 24px;
+    padding: 32px;
+    margin-bottom: 45px;
+    box-shadow: 1px 1px 15px white;
+    transition: 0.3s;
+}
+#seccion-carrusel:hover{
+    transform: translateY(-10px) scale(1.02);
+}
+.carousel{
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 1px 1px 18px black;
+}
+.carousel-inner{
+    height: 430px;
+}
+.carousel-item{
+    height: 430px;
+}
+.carousel-item img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: grayscale(100%);
+    transition: 0.4s;
+}
+.carousel:hover img{
+    filter: grayscale(0);
+    transform: scale(1.03);
+}
+.carousel-caption{
+    background: rgba(0, 0, 0, 0.72);
+    border-radius: 18px;
+    padding: 18px;
+    box-shadow: 1px 1px 10px black;
+}
+.carousel-caption h3{
+    font-size: 38px;
+    font-weight: 900;
+}
+.carousel-caption p{
+    font-size: 20px;
+}
+#menu-combos{
+    background: rgba(190, 190, 190, 0.94);
+    border-radius: 24px;
+    padding: 38px;
+    box-shadow: 1px 1px 15px white;
+}
+#menu-combos h2{
+    color: black;
+    font-size: 50px;
+    font-weight: 900;
+    font-family: "Anton", sans-serif;
+}
+#menu-combos p{
+    color: black;
+    font-size: 20px;
+}
+.combo-card{
+    background: white;
+    border-radius: 22px;
+    overflow: hidden;
+    box-shadow: 1px 1px 15px black;
+    transition: 0.3s ease;
+}
+.combo-card:hover{
+    transform: translateY(-10px) scale(1.03);
+    box-shadow: 1px 1px 20px white;
+}
+.combo-img{
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    filter: grayscale(100%);
+    transition: 0.4s;
+}
+.combo-card:hover .combo-img{
+    filter: grayscale(0);
+    transform: scale(1.08);
+}
+.combo-info{
+    padding: 26px;
+    color: black;
+}
+.combo-etiqueta{
+    display: inline-block;
+    background: black;
+    color: white;
+    padding: 8px 16px;
+    font-weight: 900;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+.combo-info h3{
+    font-size: 30px;
+    font-weight: 900;
+    margin-bottom: 12px;
+}
+.combo-info p{
+    color: black;
+    font-size: 18px;
+    line-height: 1.5;
+    margin-bottom: 22px;
+}
+.combo-footer strong{
+    font-size: 22px;
+    font-weight: 900;
+}
+.combo-footer .btn{
+    font-weight: 900;
+    text-transform: uppercase;
+    border-radius: 0;
+    transition: 0.3s;
+}
+.combo-footer .btn:hover{
+    background: white;
+    color: black;
+    transform: translateY(-5px);
+    box-shadow: 1px 1px 15px black;
+}
+#promo-compartir{
+    background: rgba(190, 190, 190, 0.94);
+    border-radius: 24px;
+    padding: 38px;
+    box-shadow: 1px 1px 15px white;
+    margin-bottom: 50px;
+}
+.imagen-promo{
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    box-shadow: 1px 1px 15px black;
+    filter: grayscale(100%);
+    transition: 0.4s;
+}
+.imagen-promo:hover{
+    filter: grayscale(0);
+    transform: scale(1.03);
+}
+.promo-texto{
+    color: black;
+}
+.promo-texto span{
+    background: black;
+    color: white;
+    padding: 10px 18px;
+    font-weight: 900;
+    display: inline-block;
+    margin-bottom: 18px;
+}
+.promo-texto h2{
+    font-size: 48px;
+    font-weight: 900;
+    color: red;
+    font-family: "Anton", sans-serif;
+}
+.promo-texto p{
+    font-size: 22px;
+    line-height: 1.6;
+}
+.promo-texto .nota{
+    font-size: 17px;
+    font-style: italic;
+    color: #333;
+}
+.promo-texto .btn{
+    border-radius: 0;
+    font-weight: 900;
+    text-transform: uppercase;
+    transition: 0.3s;
+}
+.promo-texto .btn:hover{
+    background: white;
+    color: black;
+    transform: translateY(-5px);
+    box-shadow: 1px 1px 15px black;
+}
+#pie-pagina{
+    text-align: center;
+    padding: 32px 16px 48px;
+}
+#pie-pagina p{
+    margin-bottom: 16px;
+    color: white;
+    font-weight: 600;
+    font-size: 30px;
+    text-shadow: 10px 10px 10px black;
+}
+#redes{
+    display: flex;
+    justify-content: center;
+    gap: 13px;
+    margin-top: 16px;
+}
+#redes a{
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: #10211f;
+    color: white;
+    font-size: 14px;
+    font-weight: 800;
+    transition: transform 0.3s ease, background 0.3s ease;
+    box-shadow: 1px 1px 15px whitesmoke;
+    text-decoration: none;
+}
+#redes a:hover{
+    transform: translateY(-5px) scale(1.08);
+    background: red;
+}
+.modal{
+    position: fixed !important;
+    top: 0;
+    left: 0;
+    z-index: 2000;
+    display: none;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    opacity: 0;
+    transition: opacity 0.35s ease;
+}
+.modal.show{
+    display: block !important;
+    opacity: 1;
+}
+.modal.fade .modal-dialog{
+    transform: translateY(-40px) scale(0.95);
+    opacity: 0;
+    transition: transform 0.35s ease, opacity 0.35s ease;
+}
+.modal.show .modal-dialog{
+    transform: translateY(0) scale(1);
+    opacity: 1;
+}
+.modal-dialog{
+    width: 90% !important;
+    max-width: 520px !important;
+    margin: 130px auto !important;
+}
+.modal-content{
+    background: black !important;
+    color: white !important;
+    border: 2px solid white !important;
+    border-radius: 0 !important;
+    box-shadow: 1px 1px 30px white !important;
+}
+.modal-header,
+.modal-footer{
+    padding: 22px !important;
+    display: flex !important;
+    justify-content: space-between !important;
+    align-items: center !important;
+}
+.modal-header{
+    border-bottom: 1px solid rgba(255,255,255,0.3) !important;
+}
+.modal-footer{
+    border-top: 1px solid rgba(255,255,255,0.3) !important;
+    justify-content: flex-end !important;
+}
+.modal-title{
+    font-size: 24px !important;
+    font-weight: 900 !important;
+    text-transform: uppercase !important;
+    color: white !important;
+    margin: 0 !important;
+}
+.modal-body{
+    padding: 28px 22px !important;
+}
+.modal-body p{
+    font-size: 20px !important;
+    line-height: 1.7 !important;
+    color: white !important;
+    margin: 0 !important;
+}
+.btn-close{
+    background: none !important;
+    border: none !important;
+    color: white !important;
+    font-size: 35px !important;
+    cursor: pointer !important;
+    opacity: 1 !important;
+    width: auto !important;
+    height: auto !important;
+    padding: 0 !important;
+}
+.btn-modal{
+    background: white !important;
+    color: black !important;
+    border: none !important;
+    padding: 12px 24px !important;
+    font-weight: 900 !important;
+    cursor: pointer !important;
+    border-radius: 0 !important;
+}
+.btn-modal:hover{
+    background: cornflowerblue !important;
+    color: white !important;
+}
+.modal-backdrop{
+    position: fixed !important;
+    top: 0;
+    left: 0;
+    z-index: 1990;
+    width: 100vw;
+    height: 100vh;
+    background: black !important;
+    opacity: 0;
+    transition: opacity 0.35s ease;
+}
+.modal-backdrop.show{
+    opacity: 0.75 !important;
+}
+body.modal-open{
+    overflow: hidden;
+}
+@media(max-width: 992px){
+    #menu .nav-link:hover,
+    #menu .nav-link.active{
+        transform: none;
+    }
+    #titulo h1{
+        font-size: 75px;
+    }
+    #titulo p{
+        font-size: 22px;
+    }
+    .carousel-inner,
+    .carousel-item{
+        height: 350px;
+    }
+    #menu-combos h2{
+        font-size: 38px;
+    }
+    .promo-texto h2{
+        font-size: 38px;
+    }
+    .promo-texto p{
+        font-size: 19px;
+    }
+    .imagen-promo{
+        height: 360px;
+    }
+    .combo-footer{
+        flex-direction: column;
+        align-items: flex-start !important;
+        gap: 15px;
+    }
+    .combo-footer .btn{
+        width: 100%;
+    }
+}
+@media(max-width: 576px){
+    #contenido{
+        padding-top: 150px;
+    }
+    #titulo h1{
+        font-size: 55px;
+    }
+    #titulo p{
+        font-size: 18px;
+    }
+    #seccion-carrusel,
+    #menu-combos,
+    #promo-compartir{
+        padding: 22px;
+    }
+    .carousel-inner,
+    .carousel-item{
+        height: 280px;
+    }
+    .combo-img{
+        height: 220px;
+    }
+    #pie-pagina p{
+        font-size: 24px;
+    }
+}
